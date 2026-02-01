@@ -54,6 +54,11 @@ O Discord possui barreiras rigorosas para evitar automações. Para garantir que
 # 📩 │ SUPORTE E CONTATO
 Caso encontre dificuldades na configuração ou queira sugerir melhorias, sinta-se à vontade para entrar em contato:
 
-📧 E-mail: Joaogabrielpessoal71@Gmail.com
+- **📧 E-mail: Joaogabrielpessoal71@Gmail.com**
 
-📌 Assunto: [Issue - SelfBot Divulgação]
+- **📌 Assunto: [Issue - SelfBot Divulgação]**
+
+---
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c51c2968-1af2-4ee7-b1d8-c293230c8527" />
+
