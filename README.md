@@ -38,7 +38,7 @@ Discord has strict barriers to prevent automations. To ensure the bot doesn't st
 
 ---
 
-### PROBLEM,💡 EXPLANATION & SOLUTION
+### 💡│ PROBLEM, EXPLANATION & SOLUTION
 
 - **Banishment Risk,DO NOT decrease break time (cooldown).**
 
