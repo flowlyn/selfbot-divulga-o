@@ -1,6 +1,6 @@
 <div align="center">
 
-# SELF BOT: DIVULGAÇÃO
+# SELF BOT: DISCLOSURE
 
 [![Status](https://img.shields.io/badge/STATUS-ATIVO-purple?style=for-the-badge&logo=discord)]()
 [![License](https://img.shields.io/badge/SEGURANÇA-ALERTA-red?style=for-the-badge)]()
@@ -10,25 +10,25 @@
 
 ---
 
-### 🟪 │ SOBRE O PROJETO
-> Este self-bot foi desenvolvido para automatizar o envio de mensagens (DMs) para membros de servidores específicos. É uma ferramenta de alto alcance, focada em eficiência e automação de marketing dentro do Discord.
+### 🟪 │ ABOUT THE PROJECT
+> This self-bot was developed to automate sending messages (DMs) to members of specific servers. It's a high-reach tool focused on efficiency and marketing automation within Discord.
 
 ---
 
-### 🧩 │ O DESAFIO DO CAPTCHA
-O Discord possui barreiras rigorosas para evitar automações. Para garantir que o bot não pare, a lógica de funcionamento é:
+### 🧩 │ THE CAPTCHA CHALLENGE
+Discord has strict barriers to prevent automations. To ensure the bot doesn't stop, the working logic is:
 
-* **⚡ Detecção:** O bot monitora em tempo real se o Discord disparou um desafio de Captcha.
-* **🔑 Solução:** É necessário integrar uma **API Key** de um serviço de *Captcha Solver* externo.
-* **🤖 Automação:** O bot envia o desafio automaticamente para o serviço pago, recebe a solução e conclui o envio da DM sem interrupção manual.
+* **⚡ Detection:** The bot monitors in real time whether Discord has triggered a Captcha challenge.
+* **🔑 Solution:** It is necessary to integrate an **API Key** from an external *Captcha Solver* service.
+* **🤖 Automation:** The bot automatically sends the challenge to the paid service, receives the solution, and completes sending the DM without manual interruption.
 
 ---
 
-### 🚀 │ INSTALAÇÃO E SETUP
+### 🚀 │ INSTALLATION AND SETUP
 
 <img width="666" height="80" alt="image" src="https://github.com/user-attachments/assets/f5fe914a-58ec-44ce-983d-73fb1217c727" />
 
-- Copie e cole os comandos abaixo no seu terminal para preparar o ambiente:
+- Copy and paste the commands below into your terminal to prepare the environment:
 
 >npm i discord.js-selfbot-v13
 
@@ -38,26 +38,24 @@ O Discord possui barreiras rigorosas para evitar automações. Para garantir que
 
 ---
 
-# PROBLEMA,💡 EXPLICAÇÃO & SOLUÇÃO
+# PROBLEM,💡 EXPLANATION & SOLUTION
 
-- **Risco de Banimento,NÃO diminua o tempo de intervalo (cooldown).**
+- **Banishment Risk,DO NOT decrease break time (cooldown).**
 
-- **O Discord detecta padrões de envio muito rápidos como spam agressivo. Mantenha o tempo padrão.**
+- **Discord detects very fast sending patterns as aggressive spam. Keep the default time.**
 
-- **Captcha Ativo,"Se o bot retornar erro de envio, o Captcha foi solicitado. Use uma API Solver ou resolva manualmente para destravar o fluxo."**
+- **Active Captcha,"If the bot returns a submission error, Captcha has been requested. Use a Solver API or resolve manually to unlock the flow."**
 
-- **Erro de Token,Verifique se o seu Token de conta ainda é válido. Tokens expiram se a senha da conta for alterada.**
+- **Token Error,Check if your account Token is still valid. Tokens expire if the account password is changed.**
 <img width="1022" height="613" alt="image" src="https://github.com/user-attachments/assets/26a2d780-4d4f-46b1-8bd3-e3ed6f93efe1" />
 
 ---
 
-# 📩 │ SUPORTE E CONTATO
-Caso encontre dificuldades na configuração ou queira sugerir melhorias, sinta-se à vontade para entrar em contato:
+# 📩 │ SUPPORT AND CONTACT
+If you encounter any configuration difficulties or would like to suggest improvements, please feel free to contact us:
 
-- **📧 E-mail: Joaogabrielpessoal71@Gmail.com**
+- **📧 Email: Joaogabrielpessoal71@Gmail.com**
 
-- **📌 Assunto: [Issue - SelfBot Divulgação]**
+- **📌 Subject: [Issue - SelfBot Disclosure]**
 
 ---
-
-
