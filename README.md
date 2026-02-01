@@ -60,5 +60,4 @@ Caso encontre dificuldades na configuração ou queira sugerir melhorias, sinta-
 
 ---
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c51c2968-1af2-4ee7-b1d8-c293230c8527" />
 
