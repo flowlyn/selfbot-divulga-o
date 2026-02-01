@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔮 ─── SELF BOT: DIVULGAÇÃO ─── 🔮
+# SELF BOT: DIVULGAÇÃO
 
 [![Status](https://img.shields.io/badge/STATUS-ATIVO-purple?style=for-the-badge&logo=discord)]()
 [![License](https://img.shields.io/badge/SEGURANÇA-ALERTA-red?style=for-the-badge)]()
